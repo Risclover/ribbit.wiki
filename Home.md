@@ -1,1 +1,7 @@
 Welcome to the ribbit wiki!
+
+# Features List
+
+[Features List](https://github.com/Risclover/ribbit-app/wiki/Features)
+
+# User Stories List
