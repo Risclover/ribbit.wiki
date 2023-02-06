@@ -6,3 +6,6 @@ Welcome to the ribbit wiki!
 
 # User Stories List
 [User Stories List](https://github.com/Risclover/ribbit/wiki/User-Stories)
+
+# DB Schema
+[DB Schema]
