@@ -1,0 +1,1 @@
+![](https://github.com/Risclover/reddit-clone/blob/dev/documentation/images/final_schema.png)
