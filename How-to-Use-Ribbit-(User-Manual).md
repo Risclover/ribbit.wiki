@@ -11,6 +11,8 @@ This contains instructions for various parts of Ribbit. Although the website can
 2. [Eating cheese](#eating-cheese)
 3. Pooping
 
+![Screenshot 2023-01-23 175813](https://github.com/user-attachments/assets/bf017654-e32f-4f34-8dbd-956849d06061)
+
 # About Ribbit
 Welcome to Ribbit, the best Reddit clone on the internet! There is a lot you can do on Ribbit that you can do on the real Reddit site, and more features are being implemented all the time. What follows is a list of Ribbit's current features:
 * User accounts
